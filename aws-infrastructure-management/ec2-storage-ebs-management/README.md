@@ -51,7 +51,7 @@ can see and manage it inside EC2 → EBS → Volumes in the AWS Console storage
 ![ebs-storage-gui](Images/ebs-storage-gui.png)
 ---
 
-## STEP 4 — Connect via SSH
+## STEP 4 — Connect via SSH remote
 
 ```bash
 ssh -i devops-key.pem ec2-user@<PUBLIC-IP>
