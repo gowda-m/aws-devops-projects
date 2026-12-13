@@ -7,7 +7,7 @@
 - Create EBS volume
 - Attach it to an EC2 instance
 - Mount and verify volume
-- Add test file
+- Add test file for that 
 - Take snapshot
 - Detach & reattach volume to verify persistence
 
