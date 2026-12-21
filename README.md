@@ -15,5 +15,5 @@ All projects are implemented in a practical environment to demonstrate real-worl
 * AWS (IAM, EC2, Security Groups)
 * Jenkins (CI/CD Pipelines)
 * Docker (Containerization)
-* Git & GitHub or Gitlab
-* aws Linux Administration
+* Git & GitHub
+* aws Linux Admin
